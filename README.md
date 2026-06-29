@@ -77,11 +77,13 @@ http://localhost:5173
 
 ### Todo List Page
 
-(Add Screenshot Here)
+<img width="1888" height="772" alt="image" src="https://github.com/user-attachments/assets/879529a9-3105-43c2-9323-5a7f7a0dcebb" />
+
 
 ### Todo Details Page
 
-(Add Screenshot Here)
+<img width="1032" height="469" alt="image" src="https://github.com/user-attachments/assets/b7462d5c-95c3-474a-b1d8-91fc237b7196" />
+
 
 ## Author
 
